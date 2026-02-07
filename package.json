@@ -1,0 +1,1 @@
+{"name":"sync-music-player-backend","version":"1.0.0","description":"Backend for the Sync Music Player application","main":"index.js","scripts":{"test":"echo 'Error: no test specified' && exit 1"},"author":"Prathamesh026","license":"ISC"}
